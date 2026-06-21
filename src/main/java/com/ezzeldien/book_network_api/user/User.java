@@ -15,12 +15,12 @@ import java.time.LocalDateTime;
 import java.util.Collection;
 import java.util.List;
 
-@Getter
-@Setter
-@Builder
-@AllArgsConstructor
-@NoArgsConstructor
-@Entity
+@Getter          // generate getters
+@Setter          // generate setters
+@Builder         // generate builder pattern
+@AllArgsConstructor // constructor with all fields
+@NoArgsConstructor  // empty constructor (needed by JPA)
+@Entity          // map class to database table
 @Table(name = "_user")
 @EntityListeners(AuditingEntityListener.class)
 public class User implements UserDetails, Principal {
